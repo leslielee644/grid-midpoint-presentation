@@ -386,7 +386,7 @@ body.editing .ed-panel{transform:none}
     
     <div class="reveal" style="--d: .7s; margin: 0px; display: flex; gap: 18px; align-items: center; position: absolute; left: 137px; top: 783px; width: 1600px;">
       <button class="btn white" id="getStarted" type="button" style="position: relative;">Get started →</button>
-      <a class="btn ghost" href="https://thegrid-ai.vercel.app/" target="_blank" rel="noopener" style="color:#aab4c7;font-size:20px;padding:20px 32px">Open in new tab</a>
+      <a class="btn ghost" href="https://thegrid-ai-midpoint.vercel.app/" target="_blank" rel="noopener" style="color:#aab4c7;font-size:20px;padding:20px 32px">Open in new tab</a>
     </div>
   </div>
   <div class="live" id="liveBox">
@@ -486,9 +486,9 @@ body.editing .ed-panel{transform:none}
     <div class="top"><span class="label mark"><img src="assets/grid-icon.svg" alt="">Grid</span></div>
     <h1 class="abs split" style="left:120px;top:300px;width:1150px;font-size:150px" data-split="1"><span class="w"><span style="--wd: 0.05s;">Ready</span></span> <span class="w"><span style="--wd: 0.14s;">to</span></span> <span class="w"><span style="--wd: 0.23s;">get</span></span> <span class="blue"><span class="w"><span style="--wd: 0.32s;">on</span></span> <span class="w"><span style="--wd: 0.41s;">Grid?</span></span></span></h1>
     <p class="abs reveal" style="--d: .5s; left: 124px; top: 680px; width: 900px; font-size: 32px;">Scan to open the live prototype, log in with any email.</p>
-    <span class="label abs reveal" style="--d:.65s;left:124px;bottom:72px">thegrid-ai.vercel.app · github.com/mydesignwebst-ship-it/INF2573-Team-6</span>
-    <a class="abs reveal" href="https://thegrid-ai.vercel.app/" target="_blank" rel="noopener" style="--d:.4s;left:1360px;top:300px;width:440px;height:440px;background:#fff;border-radius:40px;padding:36px;display:block;box-shadow:0 40px 110px rgba(0,0,0,.45)"><img src="assets/qr.svg" alt="QR code to thegrid-ai.vercel.app" style="width:100%;height:100%;display:block" class=""></a>
-    <span class="label abs reveal" style="--d:.8s;left:1360px;top:770px;width:440px;text-align:center">thegrid-ai.vercel.app</span>
+    <span class="label abs reveal" style="--d:.65s;left:124px;bottom:72px">thegrid-ai-midpoint.vercel.app · github.com/mydesignwebst-ship-it/INF2573-Team-6</span>
+    <a class="abs reveal" href="https://thegrid-ai-midpoint.vercel.app/" target="_blank" rel="noopener" style="--d:.4s;left:1360px;top:300px;width:440px;height:440px;background:#fff;border-radius:40px;padding:36px;display:block;box-shadow:0 40px 110px rgba(0,0,0,.45)"><img src="assets/qr.svg" alt="QR code to thegrid-ai-midpoint.vercel.app" style="width:100%;height:100%;display:block" class=""></a>
+    <span class="label abs reveal" style="--d:.8s;left:1360px;top:770px;width:440px;text-align:center">thegrid-ai-midpoint.vercel.app</span>
   </div>
 </section>
 </main>
@@ -564,7 +564,7 @@ function runCounters(slide){ if(matchMedia('(prefers-reduced-motion: reduce)').m
 /* live demo */
 const DECK_URL='http://127.0.0.1:3101/index.html';
 if(location.protocol==='file:'&&!location.search.includes('stay')){ fetch(DECK_URL,{mode:'no-cors',cache:'no-store'}).then(()=>{ location.replace(DECK_URL+location.hash); }).catch(()=>{ setTimeout(()=>toast('Embedded sites need the deck served over http — double-click "Start deck.command"'),1500); }); }
-const LIVE_URL='https://thegrid-ai.vercel.app/';     // hosted Grid
+const LIVE_URL='https://thegrid-ai-midpoint.vercel.app/';     // hosted Grid
 const LIVE_FALLBACK='http://127.0.0.1:3100/';         // local build if offline (cd ~/steep/grid && npm run dev)
 let liveLoading=false;
 function liveStat(msg,hide){ let el=$('#liveStat'); if(!el){ const box=$('#embedFull'); el=document.createElement('div'); el.className='lstat'; el.id='liveStat'; box.appendChild(el); } if(msg!=null)el.innerHTML=msg; el.classList.toggle('hide',!!hide); }
